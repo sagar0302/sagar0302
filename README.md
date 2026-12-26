@@ -32,3 +32,15 @@
 </p>
 
 ---
+
+<h3 align="left">📊 GitHub Stats:</h3>
+
+<p align="left">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=sagar0302&show_icons=true&locale=en&layout=compact&theme=transparent"
+       alt="Top Languages" />
+</p>
+
+<p align="left">
+  <img src="https://github-readme-stats.vercel.app/api?username=sagar0302&show_icons=true&locale=en&theme=transparent"
+       alt="GitHub Stats" />
+</p>
