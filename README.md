@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Sagar Chavan</h1>
-<h3 align="center">Aspiring Data Engineer | PG-DBDA Student | Coding Enthusiast</h3>
+<h3 align="center">Software Engineer | PG-DBDA Student | Coding Enthusiast</h3>
 
 <img align="right" alt="coding" width="400" src="https://raw.githubusercontent.com/rahulbanerjee26/githubProfileReadmeGenerator/main/gifs/code.gif" />
 
