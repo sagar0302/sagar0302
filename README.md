@@ -4,8 +4,8 @@
 <img align="right" alt="coding" width="400" src="https://raw.githubusercontent.com/rahulbanerjee26/githubProfileReadmeGenerator/main/gifs/code.gif" />
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=sagar0302&label=Profile%20views&color=0e75b6&style=flat" alt="sagar0302" /> </p>
-
-- 🌱 I’m currently learning **PG-DBDA (PG-Diploma in Big Data Analytics)**  
+ 
+- 🌱 I have completed **PG-DBDA (PG-Diploma in Big Data Analytics)**  
 - 💬 Ask me about **Python, Java, SQL, Databases, Big Data and ML**  
 - 📫 How to reach me: **sagarmchavan2003@gmail.com**  
 
